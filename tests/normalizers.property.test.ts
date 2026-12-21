@@ -3,7 +3,7 @@
 // browser hands back from the connect flow. Both must be total functions (never throw), and
 // parseAuthRedirect must only ever succeed when the state round-trips exactly.
 import { describe, expect, it } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { parseAuthRedirect } from "../src/connect";
 import { normalizeServerUrl } from "../src/settings";
 
